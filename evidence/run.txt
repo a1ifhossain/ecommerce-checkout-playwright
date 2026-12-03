@@ -1,0 +1,5 @@
+swag-labs-playwright | Chrome on Windows | 2026-12-03
+13 passed, 0 failed, 0 errors, 0 skipped
+Suite duration: 50.745 s
+
+System.Object[]
