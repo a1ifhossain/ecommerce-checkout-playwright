@@ -1,6 +1,6 @@
-# Swag Labs shopping regression suite · Playwright for Java
+# E-commerce Checkout Automation with Playwright
 
-This suite follows a buyer from sign-in through checkout on [Swag Labs](https://www.saucedemo.com/). It uses the site's published demo accounts and synthetic checkout details. Each case starts with an empty basket in a fresh browser context.
+This suite follows a shopper from sign-in through checkout on [Swag Labs](https://www.saucedemo.com/), a demo e-commerce store used for browser automation. It uses the site's published demo accounts and synthetic checkout details. Each case starts with an empty basket in a fresh browser context.
 
 ## Run locally
 
